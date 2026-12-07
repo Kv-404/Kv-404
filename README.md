@@ -11,6 +11,11 @@
   <a href="https://www.instagram.com/theycallmekv__/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-333333?style=flat-square&logo=instagram&logoColor=white" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/sponsors/Kv-404"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
+  <a href="https://buymeacoffee.com/404kv"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" /></a>
+</p>
+
 Computer science, in Mumbai. I build small systems a person can still read a month later, and I study cybersecurity and computer networking with the degree.
 
 A program should say what it keeps. What it stores, what it sends, and what it can finish without calling home.
